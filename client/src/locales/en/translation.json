@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "deals": "Deals",
+    "order": "Order",
+    "contact": "Find Us",
+    "about": "Our Story"
+  },
+  "hero": {
+    "title": "Baking Memories Since 2001",
+    "subtitle": "Fresh, aesthetic, and handcrafted treats baked daily with organic ingredients and zero preservatives. Welcome to your new happy place.",
+    "cta_order": "Order Online",
+    "cta_menu": "Explore Menu",
+    "badge_fresh": "Freshly Baked",
+    "badge_natural": "100% Organic",
+    "badge_love": "Baked with Love"
+  },
+  "categories": {
+    "all": "All Treats",
+    "cakes": "🎂 Cakes",
+    "pastries": "🥐 Pastries",
+    "cookies": "🍪 Cookies",
+    "cupcakes": "🧁 Cupcakes",
+    "breads": "🍞 Breads",
+    "beverages": "☕ Drinks"
+  },
+  "menu": {
+    "title": "Fresh Out of the Oven",
+    "subtitle": "Explore our curated selection of artisanal pastries, premium custom cakes, and delicious beverages.",
+    "add_to_order": "Add to Order",
+    "added": "Added!"
+  },
+  "deals": {
+    "title": "Sweet Deals & Combos",
+    "subtitle": "Grab these limited-time combos and seasonal specials before they run out!",
+    "hours_left": "hours left!",
+    "original": "Original",
+    "claim": "Claim Deal"
+  },
+  "cart": {
+    "title": "Your Order Box",
+    "empty": "Your order box is empty. Add some sweets!",
+    "subtotal": "Subtotal",
+    "proceed": "Proceed to Checkout",
+    "item": "item",
+    "items": "items"
+  },
+  "order": {
+    "title": "Finalize Your Order",
+    "subtitle": "Review your selection and tell us how you want to receive it.",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "pickup_time": "Preferred Pickup Time",
+    "order_type": "How would you like your order?",
+    "type_pickup": "Store Pickup",
+    "type_delivery": "Home Delivery",
+    "delivery_address": "Delivery Address",
+    "pickup_note": "Self-service: Your order will be ready for fresh pickup at our store.",
+    "delivery_note": "Delivery: Available for bulk orders, custom cakes, or orders above ₹2000.",
+    "delivery_not_eligible": "Not eligible for delivery. Delivery is only available for orders over ₹2000 or custom cakes/bulk orders.",
+    "pay_pickup_note": "Payment: Pay at counter on pickup (Cash / UPI / Card).",
+    "pay_delivery_note": "Payment: Pay on delivery (UPI / Cash).",
+    "summary": "Order Summary",
+    "total": "Total Amount",
+    "submit": "Place Order",
+    "submitting": "Placing Order...",
+    "success_title": "Order Placed Successfully!",
+    "success_msg": "Thank you for ordering! Your order has been registered. Save your Order ID below.",
+    "order_id": "Order ID",
+    "status": "Status",
+    "pending": "Preparing",
+    "time": "Time",
+    "back_to_menu": "Back to Menu"
+  },
+  "contact": {
+    "title": "Visit Our Happy Place",
+    "subtitle": "Come smell the fresh cinnamon rolls or order ahead for quick pickup.",
+    "address_label": "Address",
+    "address_val": "Kalyan - Bhiwandi Rd, Giridhar Nagar, Padma Nagar, Bhiwandi, Kongaon, Maharashtra 421311",
+    "hours_label": "Bake Hours",
+    "hours_val": "Tuesday - Sunday: 8:00 AM - 10:00 PM (Closed Mondays)",
+    "phone_label": "Phone & WhatsApp",
+    "phone_val": "+91 98765 43210",
+    "whatsapp_btn": "Chat on WhatsApp",
+    "whatsapp_msg": "Hi! I would like to inquire about custom cakes/ordering."
+  },
+  "about": {
+    "title": "Hey! I'm Chef Rohit",
+    "subtitle": "The 25-year-old flour power behind the oven.",
+    "bio_p1": "Growing up in a family of bakers, I fell in love with the magic of flour, sugar, and yeast. In 2021, I took over the reins of our 25-year-old family bakery and gave it a fresh, modern twist.",
+    "bio_p2": "We believe baking is an art. That's why we use premium ingredients, no artificial preservatives, and a whole lot of experimentation. From wild sourdoughs to aesthetic dusty rose pistachio cakes, we bake what makes us happy.",
+    "gallery_title": "Behind the Scenes"
+  }
+}
